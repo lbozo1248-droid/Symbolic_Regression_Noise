@@ -1,4 +1,4 @@
-# Symbolic Regression for Rediscovering Physical Laws Under Noise
+****# Symbolic Regression for Rediscovering Physical Laws Under Noise
 
 At what noise level does symbolic regression (via [PySR](https://github.com/MilesCranmer/PySR))
 stop recovering the correct algebraic form of a known physical law — and does that
@@ -76,3 +76,4 @@ levels, or rep counts) rather than the full sweep.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+********
